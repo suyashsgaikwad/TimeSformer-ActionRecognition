@@ -1,0 +1,14 @@
+# Ignore datasets and logs
+Dataset Split/
+logs/
+flagged/
+Models/
+HMDB_simp/
+__pycache__/
+*.pth
+*.pt
+*.ckpt
+
+# Optional: Ignore environment files
+.env
+*.ipynb_checkpoints
